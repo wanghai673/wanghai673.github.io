@@ -110,8 +110,6 @@ params:
       总得留下点什么吧~
 
   socialIcons:
-    - name: wechat # 社交图标名称
-      url: "/about/wechat.jpg" # 社交链接
     - name: github
       url: "https://github.com/wanghai673"
     - name: bilibili

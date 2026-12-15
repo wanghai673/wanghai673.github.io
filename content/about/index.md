@@ -27,4 +27,4 @@ cover:
 
 我正在不断学习和提升自己，期待将所学应用于实际问题。如果有相关的 **实习机会** 或者 **研究合作**，非常欢迎联系我。
 
-📫 联系方式：[微信](wechat.jpg)、[邮件](https://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&email=1154103986@qq.com)
+📫 联系方式：[邮件](https://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&email=1154103986@qq.com)
